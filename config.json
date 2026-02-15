@@ -1,0 +1,52 @@
+{
+    "tool_settings": {
+        "animation_speed": 0.02,
+        "animation_speed_fast": 0.01,
+        "delay_after_creation": 0.1,
+        "delay_between_requests": 0.2,
+        "startup_delay": 0.3
+    },
+    "clone_server": {
+        "default_copy_icon_banner": true,
+        "default_copy_emojis": true,
+        "default_copy_webhooks": true,
+        "default_skip_tickets": false,
+        "delete_target_channels": true,
+        "delete_target_roles": true,
+        "emoji_delay": 0.3,
+        "webhook_delay": 0.2,
+        "max_retries": 3
+    },
+    "token_checker": {
+        "check_nitro": true,
+        "check_billing": true,
+        "check_email": true,
+        "save_valid_tokens": true,
+        "thread_count": 5
+    },
+    "mass_report": {
+        "default_reason": "spam",
+        "delay_between_reports": 1.0,
+        "max_concurrent": 3
+    },
+    "colors": {
+        "primary": "200,0,0",
+        "success": "0,255,0",
+        "error": "255,0,0",
+        "warning": "255,255,0",
+        "info": "100,200,255",
+        "text": "255,255,255"
+    },
+    "output": {
+        "auto_save_logs": true,
+        "log_file": "Output/orbit_logs.txt",
+        "save_errors": true,
+        "timestamp_logs": true
+    },
+    "advanced": {
+        "enable_proxy_rotation": false,
+        "proxy_timeout": 10,
+        "auto_update_check": true,
+        "debug_mode": false
+    }
+}
